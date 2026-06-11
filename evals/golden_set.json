@@ -1,42 +1,60 @@
 [
   {
     "id": "q1",
-    "question": "Where is the Eiffel Tower?",
-    "relevant_doc_ids": ["d1"]
+    "question": "Am I eligible for apprenticeship if I just finished my ITI?",
+    "relevant_doc_ids": ["naps_eligibility", "naps_duration"],
+    "note": "User phrasing diverges from policy language — HyDE advantage expected"
   },
   {
     "id": "q2",
-    "question": "What year was Python first released?",
-    "relevant_doc_ids": ["d2"]
+    "question": "How much money will I get during apprenticeship?",
+    "relevant_doc_ids": ["naps_stipend"],
+    "note": "User says 'money/get', policy says 'stipend/reimbursement'"
   },
   {
     "id": "q3",
-    "question": "How do plants make food from sunlight?",
-    "relevant_doc_ids": ["d3"]
+    "question": "How do I register as an apprentice?",
+    "relevant_doc_ids": ["naps_registration"]
   },
   {
     "id": "q4",
-    "question": "What produces energy in a cell?",
-    "relevant_doc_ids": ["d4"]
+    "question": "How long does the apprenticeship training last?",
+    "relevant_doc_ids": ["naps_duration"],
+    "note": "User says 'how long', policy says 'duration'"
   },
   {
     "id": "q5",
-    "question": "How fast does light travel?",
-    "relevant_doc_ids": ["d5"]
+    "question": "Can my 7-year-old child get free school admission under the government quota?",
+    "relevant_doc_ids": ["rte_eligibility", "rte_application"],
+    "note": "User says 'government quota', policy says 'Section 12(1)(c) 25% reservation'"
   },
   {
     "id": "q6",
-    "question": "What is ML and how does it differ from traditional programming?",
-    "relevant_doc_ids": ["d6"]
+    "question": "What papers do I need to bring for RTE application?",
+    "relevant_doc_ids": ["rte_documents"],
+    "note": "User says 'papers', policy says 'documents'"
   },
   {
     "id": "q7",
-    "question": "Which river has the highest water discharge in the world?",
-    "relevant_doc_ids": ["d7"]
+    "question": "Is the school too far from my house for RTE admission?",
+    "relevant_doc_ids": ["rte_school_distance"],
+    "note": "Highly paraphrased — tests HyDE on spatial reasoning"
   },
   {
     "id": "q8",
-    "question": "What molecule carries genetic information?",
-    "relevant_doc_ids": ["d8"]
+    "question": "Will the school charge any fees from EWS students?",
+    "relevant_doc_ids": ["rte_fee"]
+  },
+  {
+    "id": "q9",
+    "question": "What happens if the employer wants to end my apprenticeship early?",
+    "relevant_doc_ids": ["naps_contract"],
+    "note": "User says 'end early', policy says 'terminate the contract'"
+  },
+  {
+    "id": "q10",
+    "question": "Does my factory have to take apprentices by law?",
+    "relevant_doc_ids": ["naps_registration"],
+    "note": "User says 'factory/by law', policy says 'employers 30+ workers/mandated'"
   }
 ]
